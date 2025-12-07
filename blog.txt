@@ -1,0 +1,12 @@
+hello form blog.txt❤️❤️❤️
+[{
+    "name": "ahemd",
+    "password": "112233",
+    "email": "ahemd@gamil.com"
+},
+{
+    "name": "mazen",
+    "password": "11223344",
+    "email": "mazen@gamil.com"
+}
+]
